@@ -2,7 +2,7 @@ version: '1'
 package:
   id: io.github.zen-generic
   name: Zen
-  version: 1.24.3.1129
+  version: 1.25.0.1130
   kind: app
   description: 'Experience tranquility while browsing the internet with Zen! Our mission
     is to give you a perfect balance for speed, privacy and productivity
@@ -48,6 +48,6 @@ build: |
   rm -rf squashfs-root
 sources:
 - kind: file
-  url: https://gh-proxy.org/https://github.com/zen-browser/desktop/releases/download/1.24.3b/zen-aarch64.AppImage
-  digest: a04917abc108762dbce78dce0afb46d09428c45f7264aa770ee7418297895225
+  url: https://gh-proxy.org/https://github.com/zen-browser/desktop/releases/download/1.25b/zen-aarch64.AppImage
+  digest: e3c7c625144f0eb50b7e87cfb61640fb3fcb6af538aae9cec8ab814ec0bb356a
   name: Zen-arm64.AppImage
